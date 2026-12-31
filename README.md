@@ -123,7 +123,6 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenWeather-EB6E4B?style=for-the-badge&logo=openweathermap&logoColor=white" />
 </p>
 
 <p align="center">
@@ -137,18 +136,6 @@
   <img src="https://img.shields.io/badge/Canvas_API-00FF41?style=for-the-badge&logo=html5&logoColor=black" />
   <img src="https://img.shields.io/badge/LocalStorage-FF6F00?style=for-the-badge&logo=storage&logoColor=white" />
 </p>
-
----
-
-## 📸 Screenshots Gallery
-
-All screenshots were captured in real browsers using **Puppeteer** and represent actual running applications.
-
-| Project | Screenshot |
-|---------|-----------|
-| DataMind Weather | ![weather](portfolio/screenshots/weather-hero.png) |
-| DataMind Tokyo | ![tokyo](portfolio/screenshots/weather-tokyo.png) |
-| DataMind London | ![london](portfolio/screenshots/weather-london.png) |
 
 ---
 
