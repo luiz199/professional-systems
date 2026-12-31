@@ -9,7 +9,6 @@
 | `timeline.png` | Linha do tempo da carreira |
 | `projetos.png` | Grid de projetos |
 | `blog.png` | Blog com artigos técnicos |
-| `depoimentos.png` | Depoimentos de clientes |
 | `contato.png` | Formulário de contato |
 | `dark-mode.png` | Tema escuro (Computer Science) |
 | `light-mode.png` | Tema claro |

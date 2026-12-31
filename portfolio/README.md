@@ -21,7 +21,6 @@
 | 📅 **Timeline** | Linha do tempo da carreira profissional |
 | 🗂️ **Projetos** | 15 projetos com filtros por categoria/tag, tilt 3D no hover e modal de detalhes |
 | 📝 **Blog** | 4 artigos técnicos integrados |
-| ⭐ **Depoimentos** | 10 depoimentos em marquee infinito (pausa no hover/foco) |
 | 📬 **Contato** | Formulário funcional com validação |
 | 🌙 **Dark/Light** | Alternância de tema com animação suave |
 | 🌎 **i18n PT/EN** | Suporte a português e inglês com toggle |
