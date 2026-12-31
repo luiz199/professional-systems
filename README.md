@@ -33,27 +33,12 @@
 
 | # | Project | Type | Stack | Live |
 |---|---------|------|-------|------|
-| 1 | **DataMind Weather** | Next.js App | Next.js, TypeScript, TailwindCSS, Framer Motion, OpenWeather | [Repo](https://github.com/luiz199/datamind-weather) |
-| 2 | **DataMind AI** | SaaS Platform | Next.js, OpenAI, TailwindCSS, Framer Motion | [View](https://github.com/luiz199/professional-systems/tree/master/datamind-ai) |
-| 3 | **Portfolio CS** | Portfolio | Alpine.js, TailwindCSS, Canvas API, PWA | [Live](https://luiz199.github.io/professional-systems/portfolio/) |
-| 4 | **RESTAU MASTER PRO** | Management System | HTML5, JavaScript, LocalStorage | [View](https://github.com/luiz199/professional-systems/tree/master/restau-master-pro) |
-| 5 | **FitManager Pro** | Management System | Alpine.js, TailwindCSS, Lucide | [View](https://github.com/luiz199/professional-systems/tree/master/fitmanager-pro) |
-| 6 | **OpenClaw** | Game | Java | [View](https://github.com/luiz199/professional-systems/tree/master/openclaw) |
-| 7 | **Avatar World** | Game | Java | [View](https://github.com/luiz199/professional-systems/tree/master/avatarworld) |
-
----
-
-## 🌦️ Featured: DataMind Weather
-
-> Real-time weather application with 5-day forecast, GPS detection, and futuristic neon design.
-
-<p align="center">
-  <img src="portfolio/screenshots/datamind-weather.png" alt="DataMind Weather Screenshot" width="90%" />
-</p>
-
-**Stack:** Next.js 14 · TypeScript · TailwindCSS · Framer Motion · OpenWeather API  
-**Highlights:** City search with history · GPS geolocation · Live clock · Particle background · Glassmorphism neon design  
-**Repository:** [github.com/luiz199/datamind-weather](https://github.com/luiz199/datamind-weather)
+| 1 | **DataMind AI** | SaaS Platform | Next.js, OpenAI, TailwindCSS, Framer Motion | [View](https://github.com/luiz199/professional-systems/tree/master/datamind-ai) |
+| 2 | **Portfolio CS** | Portfolio | Alpine.js, TailwindCSS, Canvas API, PWA | [Live](https://luiz199.github.io/professional-systems/portfolio/) |
+| 3 | **RESTAU MASTER PRO** | Management System | HTML5, JavaScript, LocalStorage | [View](https://github.com/luiz199/professional-systems/tree/master/restau-master-pro) |
+| 4 | **FitManager Pro** | Management System | Alpine.js, TailwindCSS, Lucide | [View](https://github.com/luiz199/professional-systems/tree/master/fitmanager-pro) |
+| 5 | **OpenClaw** | Game | Java | [View](https://github.com/luiz199/professional-systems/tree/master/openclaw) |
+| 6 | **Avatar World** | Game | Java | [View](https://github.com/luiz199/professional-systems/tree/master/avatarworld) |
 
 ---
 
@@ -171,7 +156,6 @@ All screenshots were captured in real browsers using **Puppeteer** and represent
 
 ```
 /
-├── datamind-weather/     # Next.js weather forecast app (separate repo)
 ├── datamind-ai/          # SaaS AI platform (single-file)
 ├── portfolio/            # CS-themed portfolio with PWA
 ├── restau-master-pro/    # Restaurant management system
